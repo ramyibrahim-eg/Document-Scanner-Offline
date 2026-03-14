@@ -31,19 +31,19 @@ A powerful, offline-first document scanning and management application built wit
 
 ### 📲 Download
 
-[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.xcodes.website.document.scanning)
+[![Google Play Store](https://img.shields.io/badge/Google%20Play-Download-blue?logo=google-play)](https://play.google.com/store/apps/details?id=com.xcodes.website.document.scanning)
 
 ---
 
 ## 📱 Application Screenshots
 
 <p align="center">
-  <img src="Screenshots/en/en-1.png" alt="Speed Screen" width="130" />
-  <img src="Screenshots/en/en-2.png" alt="History Screen" width="130" />
-  <img src="Screenshots/en/en-3.png" alt="Session Details Screen" width="130" />
-  <img src="Screenshots/en/en-4.png" alt="Settings Screen" width="130" />
-  <img src="Screenshots/en/en-5.jpeg" alt="Splash Screen" width="130" />
-  <img src="Screenshots/en/en-6.jpeg" alt="Splash Screen" width="130" />
+  <img src="/screen/en-1.png" alt="Speed Screen" width="130" />
+  <img src="/screen/en-2.png" alt="History Screen" width="130" />
+  <img src="/screen/en-3.png" alt="Session Details Screen" width="130" />
+  <img src="/screen/en-4.png" alt="Settings Screen" width="130" />
+  <img src="/screen/en-5.jpeg" alt="Splash Screen" width="130" />
+  <img src="/screen/en-6.jpeg" alt="Splash Screen" width="130" />
 </p>
 
 ---
